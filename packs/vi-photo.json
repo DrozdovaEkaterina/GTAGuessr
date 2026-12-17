@@ -1,0 +1,445 @@
+[
+  {
+    "id": "clothing-001",
+    "x": 501.5,
+    "y": 456.8,
+    "name": "Stock 305",
+    "area": "Vice City",
+    "screenshot": "screenshots/clothing-001.jpg",
+    "confidence": "community"
+  },
+  {
+    "id": "haircut-001",
+    "x": 431.9,
+    "y": 618.3,
+    "name": "Sara's Unisex Salon",
+    "area": "Hamlet",
+    "screenshot": "screenshots/haircut-001.jpg",
+    "confidence": "community"
+  },
+  {
+    "id": "tattoo-001",
+    "x": 500.2,
+    "y": 454.5,
+    "name": "Electric Fang Tattoo",
+    "area": "Vice City",
+    "screenshot": "screenshots/tattoo-001.jpg",
+    "confidence": "community"
+  },
+  {
+    "id": "safehouse-001",
+    "x": 438.4,
+    "y": 684.9,
+    "name": "Jason's House",
+    "area": "Key Lento",
+    "screenshot": "screenshots/safehouse-001.jpg",
+    "confidence": "community"
+  },
+  {
+    "id": "safehouse-002",
+    "x": 497.2,
+    "y": 473.9,
+    "name": "Bayside Apartments, 201",
+    "area": "Vice City",
+    "screenshot": "screenshots/safehouse-002.jpg",
+    "confidence": "community"
+  },
+  {
+    "id": "safehouse-003",
+    "x": 344.7,
+    "y": 403.8,
+    "name": "Starlet Motel",
+    "area": "Port Gellhorn",
+    "screenshot": "screenshots/safehouse-003.jpg",
+    "confidence": "community"
+  },
+  {
+    "id": "food-and-drink-001",
+    "x": 318.7,
+    "y": 370.7,
+    "name": "Hank's Waffles",
+    "area": "Port Gellhorn",
+    "screenshot": "screenshots/food-and-drink-001.jpg",
+    "confidence": "community"
+  },
+  {
+    "id": "landmark-001",
+    "x": 419.4,
+    "y": 364.4,
+    "name": "Ambrosia Raceway Park",
+    "area": "Ambrosia",
+    "screenshot": "screenshots/gta6-landmark-001.webp",
+    "confidence": "community"
+  },
+  {
+    "id": "landmark-002",
+    "x": 432.1,
+    "y": 695.2,
+    "name": "Brian's Boat Works & Marina",
+    "area": "Key Lento",
+    "screenshot": "screenshots/landmark-002.jpg",
+    "confidence": "community"
+  },
+  {
+    "id": "landmark-003",
+    "x": 461.8,
+    "y": 479.6,
+    "name": "Fleeca Field",
+    "area": "Vice City",
+    "screenshot": "screenshots/landmark-003.jpg",
+    "confidence": "community"
+  },
+  {
+    "id": "landmark-004",
+    "x": 301,
+    "y": 440.2,
+    "name": "Gellhorn International Raceway",
+    "area": "Port Gellhorn",
+    "screenshot": "screenshots/landmark-004.jpg",
+    "confidence": "community"
+  },
+  {
+    "id": "landmark-005",
+    "x": 450.3,
+    "y": 364.1,
+    "name": "Lake Leonida",
+    "screenshot": "screenshots/landmark-005.jpg",
+    "confidence": "community"
+  },
+  {
+    "id": "landmark-006",
+    "x": 428.3,
+    "y": 604.2,
+    "name": "Leonida Penitentiary",
+    "area": "Hamlet",
+    "screenshot": "screenshots/landmark-006.jpg",
+    "confidence": "community"
+  },
+  {
+    "id": "landmark-007",
+    "x": 573.3,
+    "y": 492,
+    "name": "Ocean View Hotel",
+    "area": "Vice Beach",
+    "screenshot": "screenshots/landmark-007.jpg",
+    "confidence": "community"
+  },
+  {
+    "id": "landmark-008",
+    "x": 404.8,
+    "y": 312.9,
+    "name": "Mount Kalaga National Park",
+    "screenshot": "screenshots/landmark-008.jpg",
+    "confidence": "community"
+  },
+  {
+    "id": "landmark-009",
+    "x": 537.9,
+    "y": 525.8,
+    "name": "Port Vice City",
+    "screenshot": "screenshots/landmark-009.jpg",
+    "confidence": "community"
+  },
+  {
+    "id": "landmark-010",
+    "x": 502.5,
+    "y": 498.6,
+    "name": "Sahara Arena",
+    "area": "Vice City",
+    "screenshot": "screenshots/landmark-010.jpg",
+    "confidence": "community"
+  },
+  {
+    "id": "landmark-011",
+    "x": 444.8,
+    "y": 534.8,
+    "name": "Vice City International Airport",
+    "area": "Vice City",
+    "screenshot": "screenshots/landmark-011.jpg",
+    "confidence": "community"
+  },
+  {
+    "id": "landmark-012",
+    "x": 497.3,
+    "y": 521.3,
+    "name": "Megamundo Building",
+    "area": "Vice City",
+    "screenshot": "screenshots/landmark-012.jpg",
+    "confidence": "community"
+  },
+  {
+    "id": "nightclub-001",
+    "x": 491,
+    "y": 496.9,
+    "name": "NINE1NINE",
+    "area": "Vice City",
+    "screenshot": "screenshots/nightclub-001.jpg",
+    "confidence": "community"
+  },
+  {
+    "id": "food-and-drink-002",
+    "x": 441.6,
+    "y": 676.8,
+    "name": "The Rusty Anchor",
+    "area": "Key Lento",
+    "screenshot": "screenshots/food-and-drink-002.jpg",
+    "confidence": "community"
+  },
+  {
+    "id": "nightclub-002",
+    "x": 312.8,
+    "y": 400.1,
+    "name": "Delights",
+    "area": "Port Gellhorn",
+    "screenshot": "screenshots/nightclub-002.jpg",
+    "confidence": "community"
+  },
+  {
+    "id": "landmark-013",
+    "x": 494.7,
+    "y": 384.8,
+    "name": "Evergreen Shopping Mall",
+    "area": "Waning Sands",
+    "screenshot": "screenshots/gta6-landmark-013.webp",
+    "confidence": "community"
+  },
+  {
+    "id": "landmark-014",
+    "x": 512.1,
+    "y": 541.9,
+    "name": "Pegassi Residences North Tower",
+    "area": "Vice City",
+    "screenshot": "screenshots/landmark-014.jpg",
+    "confidence": "community"
+  },
+  {
+    "id": "landmark-015",
+    "x": 513.5,
+    "y": 545.8,
+    "name": "Pegassi Residences South Tower",
+    "area": "Vice City",
+    "screenshot": "screenshots/landmark-015.jpg",
+    "confidence": "community"
+  },
+  {
+    "id": "nightclub-003",
+    "x": 491,
+    "y": 474.2,
+    "name": "Jack of Hearts",
+    "area": "Vice City",
+    "screenshot": "screenshots/nightclub-003.jpg",
+    "confidence": "community"
+  },
+  {
+    "id": "landmark-016",
+    "x": 512.6,
+    "y": 508.4,
+    "name": "Vice City Ferris Wheel",
+    "area": "Vice City",
+    "screenshot": "screenshots/landmark-016.jpg",
+    "confidence": "community"
+  },
+  {
+    "id": "landmark-017",
+    "x": 501.6,
+    "y": 455.8,
+    "name": "Stockyard Walls",
+    "area": "Vice City",
+    "screenshot": "screenshots/landmark-017.jpg",
+    "confidence": "community"
+  },
+  {
+    "id": "landmark-018",
+    "x": 294.5,
+    "y": 712.6,
+    "name": "Naval Air Station",
+    "screenshot": "screenshots/gta6-landmark-018.webp",
+    "confidence": "community"
+  },
+  {
+    "id": "landmark-019",
+    "x": 408.9,
+    "y": 646.4,
+    "name": "Grassrivers",
+    "screenshot": "screenshots/landmark-019.jpg",
+    "confidence": "community"
+  },
+  {
+    "id": "landmark-020",
+    "x": 380.8,
+    "y": 715.1,
+    "name": "Leonida Keys",
+    "screenshot": "screenshots/landmark-020.jpg",
+    "confidence": "community"
+  },
+  {
+    "id": "landmark-021",
+    "x": 514.5,
+    "y": 566.7,
+    "name": "Vice City Oceanarium",
+    "screenshot": "screenshots/landmark-021.jpg",
+    "confidence": "community"
+  },
+  {
+    "id": "landmark-022",
+    "x": 381.2,
+    "y": 371,
+    "name": "Thrillbilly Mud Club",
+    "area": "Ambrosia",
+    "screenshot": "screenshots/landmark-022.jpg",
+    "confidence": "community"
+  },
+  {
+    "id": "vehicle-mod-shop-001",
+    "x": 484.9,
+    "y": 481.9,
+    "name": "Rideout Customs",
+    "area": "Vice City",
+    "screenshot": "screenshots/vehicle-mod-shop-001.jpg",
+    "confidence": "community"
+  },
+  {
+    "id": "garage-001",
+    "x": 385.7,
+    "y": 597.3,
+    "name": "Paradise Garage",
+    "area": "Watson Bay",
+    "screenshot": "screenshots/garage-001.jpg",
+    "confidence": "community"
+  },
+  {
+    "id": "public-transport-001",
+    "x": 494.5,
+    "y": 488.1,
+    "name": "Vice City Arts Center Metro Station",
+    "area": "Vice City",
+    "screenshot": "screenshots/gta6-public-transport-001.webp",
+    "confidence": "community"
+  },
+  {
+    "id": "landmark-023",
+    "x": 394.2,
+    "y": 526.3,
+    "name": "Vice City Sign",
+    "area": "Vice City",
+    "screenshot": "screenshots/landmark-023.webp",
+    "confidence": "community"
+  },
+  {
+    "id": "nightclub-004",
+    "x": 558.1,
+    "y": 470.2,
+    "name": "Effluvia",
+    "area": "Vice Beach",
+    "screenshot": "screenshots/nightclub-004.webp",
+    "confidence": "community"
+  },
+  {
+    "id": "marina-001",
+    "x": 431.3,
+    "y": 692.7,
+    "name": "Key Lento Marina Club",
+    "area": "Key Lento",
+    "screenshot": "screenshots/marina-001.webp",
+    "confidence": "community"
+  },
+  {
+    "id": "landmark-025",
+    "x": 425.2,
+    "y": 387.8,
+    "name": "Allied Crystal",
+    "area": "Ambrosia",
+    "screenshot": "screenshots/gta6-landmark-025.webp",
+    "confidence": "community"
+  },
+  {
+    "id": "police-station-001",
+    "x": 558.7,
+    "y": 499.5,
+    "name": "Vice Beach Police Department",
+    "area": "Vice Beach",
+    "screenshot": "screenshots/gta6-police-station-001.webp",
+    "confidence": "community"
+  },
+  {
+    "id": "police-station-002",
+    "x": 423.3,
+    "y": 378.7,
+    "name": "Ambrosia Police Department",
+    "area": "Ambrosia",
+    "screenshot": "screenshots/gta6-police-station-002.webp",
+    "confidence": "community"
+  },
+  {
+    "id": "fire-station-001",
+    "x": 463.8,
+    "y": 508.5,
+    "name": "City of Vice Fire Rescue Station",
+    "area": "Vice City",
+    "screenshot": "screenshots/gta6-fire-station-001.webp",
+    "confidence": "community"
+  },
+  {
+    "id": "bank-001",
+    "x": 559.2,
+    "y": 455.3,
+    "name": "Fleeca - Washington Beach",
+    "area": "Vice Beach",
+    "screenshot": "screenshots/gta6-bank-001.webp",
+    "confidence": "community"
+  },
+  {
+    "id": "bank-002",
+    "x": 565,
+    "y": 510.4,
+    "name": "Fleeca - Ocean Beach",
+    "area": "Vice Beach",
+    "screenshot": "screenshots/gta6-bank-002.webp",
+    "confidence": "community"
+  },
+  {
+    "id": "food-and-drink-004",
+    "x": 347.8,
+    "y": 617.9,
+    "name": "Bite House",
+    "area": "Watson Bay",
+    "screenshot": "screenshots/food-and-drink-004.webp",
+    "confidence": "community"
+  },
+  {
+    "id": "food-and-drink-006",
+    "x": 313.2,
+    "y": 404.5,
+    "name": "Lucky Plucker",
+    "area": "Port Gellhorn",
+    "screenshot": "screenshots/gta6-food-and-drink-006.webp",
+    "confidence": "community"
+  },
+  {
+    "id": "food-and-drink-007",
+    "x": 575.4,
+    "y": 480.4,
+    "name": "The Amalfi",
+    "area": "Vice Beach",
+    "screenshot": "screenshots/food-and-drink-007.webp",
+    "confidence": "community"
+  },
+  {
+    "id": "food-and-drink-008",
+    "x": 572.7,
+    "y": 493.6,
+    "name": "Seven Seas Seafood",
+    "area": "Vice Beach",
+    "screenshot": "screenshots/food-and-drink-008.webp",
+    "confidence": "community"
+  },
+  {
+    "id": "food-and-drink-010",
+    "x": 500.1,
+    "y": 463.9,
+    "name": "Perkins Deli",
+    "area": "Vice City",
+    "screenshot": "screenshots/gta6-food-and-drink-010.webp",
+    "confidence": "community"
+  }
+]
