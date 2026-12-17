@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#10151b"><title>Neon Coast – City Hunt</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<canvas id="world" aria-label="Трёхмерный город"></canvas><div class="vignette"></div>
+<div id="signs" aria-hidden="true"></div>
+<header><a class="brand" href="./"><span class="logo">N<span>C</span></span><span>NEON COAST<small>C I T Y &nbsp; H U N T</small></span></a><div class="stats" id="stats" hidden><div><small>ИГРОК</small><b id="player">01</b></div><div><small>РАУНД</small><b id="round">1 / 5</b></div><div><small>ОЧКИ</small><b id="score">0</b></div><div><small>ВРЕМЯ</small><b id="timer">02:00</b></div></div><button id="home" class="ghost" hidden>⌂ Меню</button></header>
+<main id="menu" class="overlay">
+<section class="intro"><div class="eyebrow"><i></i> ГЕОГРАФИЧЕСКАЯ ИГРА • 3D</div><h1>NEON<br><em>COAST.</em></h1><p>Солнечное побережье. Ночные огни. Знакомые улицы незнакомого города. Найди своё местоположение.</p>
+<div class="modecards"><button class="mode selected" data-mode="solo"><span>01</span><b>Одиночная игра</b><small>Проверь свою интуицию</small></button><button class="mode" data-mode="duel"><span>02</span><b>Дуэль</b><small>Два игрока за одним экраном</small></button><button class="mode" data-mode="challenge"><span>↗</span><b>Вызов другу</b><small>Одинаковые локации по ссылке</small></button></div>
+<div class="settings"><label>Раунды <select id="rounds"><option>3</option><option selected>5</option><option>10</option></select></label><label>Время <select id="time"><option value="60">1 мин</option><option value="120" selected>2 мин</option><option value="0">Без лимита</option></select></label></div>
+<button class="primary" id="start">Начать игру <span>↗</span></button><p class="hint" id="challengeHint"></p></section>
+<aside class="menu-map"><div class="panel-head"><span>КАРТА ГОРОДА</span><span class="tag">8 районов</span></div><canvas id="previewMap" width="540" height="510"></canvas><div class="preview-foot"><span><i></i> Открытый мир</span><span>Побережье • Город • Пустыня</span></div></aside>
+</main>
+<section id="game" hidden><div class="compass" id="compass">N</div><div class="instructions">Перетаскивай для обзора • WASD / стрелки для движения</div><div class="controls"><button data-move="forward" aria-label="Вперёд">↑</button><div><button data-move="left" aria-label="Влево">←</button><button data-move="back" aria-label="Назад">↓</button><button data-move="right" aria-label="Вправо">→</button></div><button id="reset" class="small">↺ Стартовая точка</button></div><aside class="mapbox" id="mapbox"><div class="panel-head"><strong>Где ты находишься?</strong><button id="expand" class="icon" title="Развернуть карту">⤢</button></div><canvas id="map" width="640" height="600" aria-label="Карта города: выберите точку"></canvas><div class="map-foot"><span id="mapHint">Отметь место на карте</span><button id="guess" class="primary" disabled>Подтвердить</button></div></aside></section>
+<div id="dialog" class="dialog" hidden><section class="result"><div class="eyebrow" id="resultLabel">РАУНД ЗАВЕРШЁН</div><h2 id="resultTitle"></h2><div id="resultDetails"></div><canvas id="resultMap" width="640" height="600"></canvas><div id="resultButtons"></div></section></div>
+<div class="toast" id="toast" hidden></div>
+<footer>NEON COAST <span>•</span> Оригинальный вымышленный город</footer>
+<script src="city.js"></script><script src="game.js"></script></body></html>
