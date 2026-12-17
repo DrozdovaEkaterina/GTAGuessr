@@ -1,18 +1,42 @@
 <!doctype html>
-<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#26211c"><title>GTAGuessr — дорожный атлас</title><link rel="stylesheet" href="worlds.css?v=3"></head>
+<html lang="ru">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#111323"><title>GTAGuessr</title><link rel="stylesheet" href="game.css?v=4"></head>
 <body>
-<header><a href="./" class="brand">GTA<span>GUESSR</span></a><a href="demo.html" class="demo">Тестовая игра: Neon Coast ↗</a></header>
-<main id="menu">
-<div class="intro"><div class="intro-text"><h1>Дорожный<br><em>атлас.</em></h1><p>Исследуй улицы, переходи между точками съёмки, ориентируйся по деталям и угадай исходную локацию.</p></div></div>
-<h2>Выбери игровой мир</h2><section class="worlds" id="worlds"></section>
-<section class="actions"><label>Раунды <select id="rounds"><option>3</option><option selected>5</option><option>10</option></select></label><label>Таймер <select id="time"><option value="0">Без лимита</option><option value="60">1 минута</option><option value="120" selected>2 минуты</option></select></label><button id="start" disabled>Начать путешествие →</button></section><p id="notice" role="status"></p><section style="margin:16px 0;padding:16px;border:1px solid #897354;border-radius:5px;background:#30271f"><strong>GTA VI · Фоторазведка</strong><p>50 кадров с координатами из Open GTA 6 Map. Отдельный режим без обзора 360°.</p><a href="photo-vi.html" style="display:inline-block;padding:10px 16px;background:#d99859;color:#241d17;font:700 14px system-ui;text-decoration:none;border-radius:4px">Играть по фотографиям →</a></section>
-<details id="sources"><summary>Источники карт и доступность панорам</summary><div class="sourcegrid">
-<article><strong>GTA VI · Leonida</strong><a href="https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available" target="_blank" rel="noopener">Официальная карта Rockstar ↗</a><a href="https://leonidamaps.app/map?m=key-lento" target="_blank" rel="noopener">Интерактивная карта Leonida Maps ↗</a></article>
-<article><strong>GTA V · Los Santos</strong><a href="https://gta-5-map.com/" target="_blank" rel="noopener">MapGenie / GTA 5 Map ↗</a><a href="https://www.gtabase.com/grand-theft-auto-v/map-locations/" target="_blank" rel="noopener">GTABase ↗</a></article>
-<article><strong>GTA San Andreas</strong><a href="https://jeanropke.github.io/GTASAMap/" target="_blank" rel="noopener">GTA SA Interactive Map ↗</a><a href="https://www.gtabase.com/gta-san-andreas/map-locations/" target="_blank" rel="noopener">GTABase ↗</a></article>
-</div><p>Карты доступны как внешние справочники. Для игры необходимы разрешённые к использованию панорамы 360° с координатами и связи между соседними точками. Такие наборы пока не подключены.</p></details>
-<details id="import"><summary>Подключить собственный набор материалов</summary><p>Локальные материалы не отправляются на сервер. Карта и панорамы 2:1 должны быть разрешены к использованию.</p><label>Игровой мир <select id="importWorld"><option value="vi">GTA VI</option><option value="v">GTA V</option><option value="sa">GTA San Andreas</option></select></label><div class="fields"><label>Карта <input id="mapFile" type="file" accept="image/*"></label><label>Панорамы 360° (до 50) <input id="panoFiles" type="file" accept="image/*" multiple></label></div><button id="prepare">Указать координаты</button><div id="editor" hidden><p id="editorLabel"></p><div class="editgrid"><img id="editPreview" alt="Панорама для разметки"><canvas id="editMap" width="720" height="520" aria-label="Карта для указания точки"></canvas></div><label>Азимут центра панорамы, ° <input id="heading" type="number" min="0" max="359" value="0"></label><p id="editStatus"></p><button id="savePoint" disabled>Сохранить точку</button></div><div id="linkEditor" hidden><h3>Связи между панорамами</h3><p>Соедини только соседние точки, между которыми можно пройти. Связи двусторонние.</p><div class="linkrow"><label>От <select id="linkFrom"></select></label><label>До <select id="linkTo"></select></label><button id="addLink" type="button">Добавить связь</button></div><div id="linkList"></div><button id="finishImport">Сохранить набор</button></div><p id="importStatus" role="status"></p></details>
+<div class="cover" aria-hidden="true"></div>
+<header class="topbar">
+<a class="wordmark" href="./" aria-label="GTAGuessr — главная">GTA<span>GUESSR</span><i></i></a>
+<div class="hud" id="hud" hidden><span id="round"></span><span class="score" id="points"></span></div>
+<button class="quiet" id="exit" hidden>В меню</button>
+</header>
+<main id="menu" class="menu">
+  <div class="menu-content">
+    <h1>GTA<span>GUESSR</span><span class="period">.</span></h1>
+    <p class="tagline">Узнаешь эти улицы?</p>
+    <p class="intro">Окажись в случайной локации, изучи окружение и отметь место на карте.</p>
+    <div class="session">
+      <label for="roundCount">Раунды</label>
+      <select id="roundCount"><option value="5">5 раундов</option><option value="10">10 раундов</option><option value="50">50 раундов</option></select>
+    </div>
+    <button id="begin" class="primary start" disabled>Играть <span aria-hidden="true">→</span></button>
+    <p id="state" class="status" role="status">Загрузка карты…</p>
+  </div>
+  <footer class="credits">
+    <details><summary>Об игре и источниках</summary><p>Неофициальная браузерная игра. Сейчас доступно 50 локаций по игровым снимкам; обзор 360° пока не подключён. Карта и координаты сообщества: <a href="https://github.com/fbritoferreira/gta6" target="_blank" rel="noopener">Open GTA 6 Map</a> (fbritoferreira), данные <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, формат изменён. Точность отдельных точек не подтверждена. Изображения принадлежат правообладателям.</p></details>
+  </footer>
 </main>
-<section id="game" hidden><canvas id="panorama" aria-label="Панорама 360 градусов"></canvas><div class="hud"><b id="gameWorld"></b><span id="roundLabel"></span><span id="score"></span><span id="timer"></span><button id="quit" class="sub">Меню</button></div><div class="hint">Мышь / палец — обзор • колесо — приближение • стрелки — переходы</div><div id="waypoints" class="waypoints"></div><div class="walkbar"><button id="back" class="sub" disabled>← Назад</button><button id="returnStart" class="sub">К старту</button><span id="walkStatus" role="status"></span></div><aside class="minimap" id="minimap"><div class="maphead"><b>Отметь исходную точку</b><button id="expand" class="sub" aria-label="Развернуть карту">⤢</button></div><canvas id="guessMap" width="720" height="520" aria-label="Карта: отметь место"></canvas><button id="guess" disabled>Подтвердить</button></aside><div id="gameError" role="alert"></div></section>
-<div id="result" class="modal" hidden><article><h2 id="resultTitle"></h2><p id="resultText"></p><canvas id="resultMap" width="720" height="520"></canvas><button id="next">Следующий раунд</button></article></div>
-<script src="worlds.js?v=3"></script></body></html>
+<section id="play" class="play" hidden>
+  <div class="scene"><img id="photo" alt="Снимок неизвестной локации"><div class="shade"></div></div>
+  <div class="scene-tools"><span class="scene-label">ФОТОЛОКАЦИЯ</span><button id="zoomPhoto" class="quiet" aria-pressed="false">Весь кадр</button></div>
+  <div id="roundState" class="round-status" role="status"></div>
+  <div class="answer-panel" id="answer" aria-live="polite">Определи, где ты находишься.</div>
+  <aside class="map-panel" id="mapPanel">
+    <div class="map-top"><h2>Карта мира</h2><div class="mini-actions"><button id="expand" title="Развернуть карту" aria-label="Развернуть карту" aria-pressed="false">⤢</button><button id="hideMap" aria-label="Свернуть карту" title="Свернуть карту">−</button></div></div>
+    <div class="map-body" id="mapBody">
+      <div class="map-canvas"><canvas id="map" width="700" height="700" aria-label="Карта: отметь место. Перетаскивай для перемещения."></canvas><div class="map-controls"><button id="in" aria-label="Увеличить карту">+</button><button id="out" aria-label="Уменьшить карту">−</button><button id="fit" aria-label="Показать всю карту" title="Показать всю карту">⌂</button></div></div>
+      <div class="map-bottom"><p>Отметь точку на карте</p><button id="guess" class="primary" disabled>Подтвердить</button></div>
+    </div>
+  </aside>
+  <button id="showMap" class="primary show-map" hidden>Открыть карту</button>
+</section>
+<script src="game.js?v=4"></script>
+</body></html>
