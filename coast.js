@@ -14,7 +14,7 @@ function cover(){
  palm(w*.94,h*.19,h/570,1);palm(w*.83,h*.53,h/900,-1);palm(w*.51,h*.35,h/710,-1);palm(w*.08,h*.22,h/620,1);
 }
 cover();window.addEventListener('resize',cover);
-const A='PQskh7q-leE',B='_7Fu2CNM1hQ';
+const A='T53s1QppTa0';
 const locations=[
  ['Via Rodeo',40,64,'YiPSAqTbI2o',25,50,75],
  ['Santa Maria Pier',20,85,'90FXTLIv5jc',25,50,75],
@@ -22,21 +22,30 @@ const locations=[
  ['The Strip',77,24,'yEEOL4h0s-Y',25,50,75],
  ['Old Venturas Strip',80,15,'mkg6E9LaGUk',25,50,75],
  ['Walk of Fame',46,57,'dHiojwZw81A',25,50,75],
- ['Chumash',14,48,A,40,155,240],
- ['Del Perro Pier / Vespucci Beach',20,72,A,664,815],
- ['Vespucci Canals',29,76,A,1920,2080],
- ['South Los Santos',55,83,A,2480,2820,3200],
- ['Rockford Hills',35,58,A,4470,4740],
- ['Sandy Shores',57,32,A,5720,6120,6500],
- ['Grapeseed',60,20,A,8320,8800,9200],
- ['Mirror Park',71,64,A,10840,11320],
- ['Vinewood Boulevard',56,56,A,11740,12120],
- ['Downtown',49,68,B,120,350],
- ['Mission Row',62,73,B,1520,1620],
- ['Vespucci Beach',23,79,B,2400,3130],
- ['Little Seoul',38,71,B,3320,3670],
- ['Alamo Sea',45,26,B,4290],
- ['Raton Canyon',22,24,B,4180]
+ ['Chumash',14,48,A,5870],
+ ['Del Perro Beach',20,72,A,5540],
+ ['Vespucci Canals',29,76,A,4090,4430],
+ ['South Los Santos',55,83,A,11850,12300,12740],
+ ['Rockford Hills',35,58,A,2780,3200],
+ ['Sandy Shores',57,32,A,1670,2000,2400],
+ ['Grapeseed',60,20,A,7900],
+ ['Mirror Park',71,64,A,7200],
+ ['Vinewood Boulevard',56,56,A,6500],
+ ['Downtown',49,68,A,9490,9820],
+ ['Paleto Bay',35,12,A,6090],
+ ['Vespucci Beach',23,79,A,250,660],
+ ['Little Seoul',38,71,A,10820],
+ ['Alamo Sea',45,26,A,8410],
+ ['Raton Canyon',22,24,A,8730],
+ ['Vinewood Hills',55,49,A,74],
+ ['Galileo Observatory',42,46,A,6970],
+ ['Kortz Center',26,53,A,3720],
+ ['West Vinewood',49,61,A,10090],
+ ['Puerto Del Sol',34,84,A,11160],
+ ['Del Perro',27,67,A,5010],
+ ['Mount Chiliad',43,18,A,9325],
+ ['Lake Vinewood Estates',61,46,A,7730],
+ ['Chumash Beach Resort',12,40,A,1300]
 ];
 const all=locations.flatMap((p,id)=>p.slice(4).map(time=>({id,time,video:p[3]})));
 function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
